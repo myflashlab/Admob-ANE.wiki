@@ -1,0 +1,1 @@
+To generate a new Banner Ad, you must have initialized the Admob ANE. 
