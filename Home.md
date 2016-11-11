@@ -1,4 +1,4 @@
-Thanks for your interest in our [Admob Air Native Extension](http://www.myflashlabs.com/product/firebase-admob-air-native-extension/). This Wiki includes all the information you would need to setup Admob services in your Air app.
+Thanks for your interest in our [Admob Air Native Extension](http://www.myflashlabs.com/product/firebase-admob-air-native-extension/). This Wiki includes all the information you would need to setup Admob in your Air app.
 
 ### Activating Admob ###
 [01. Setup for an Admob account](https://github.com/myflashlab/Admob-ANE/wiki/01.-Setup-for-an-Admob-account)  
