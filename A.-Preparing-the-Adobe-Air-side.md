@@ -21,7 +21,7 @@ implementing the Admob ANE into your Air project is similar to all the other ANE
 To test if you have successfully embedded the ANE, import ```com.myflashlab.air.extensions.admob.AdMob;``` and then call ```AdMob.init(stage, "");``` If you received any error message or your app crashed, it means that there is something wrong in your setup. If that's the case, please watch [these videos here on YouTube](https://www.youtube.com/watch?v=Oubsb_3F3ec&list=PL_mmSjScdnxnSDTMYb1iDX4LemhIJrt1O). In these videos, I have explained all different reasons that might have caused the crash. To help you even more, I can list some of the specefic mistakes that developers make when using this ANEs:
 - Do NOT run the ANE on a simulator. Use a real device.
 - Use the latest Adobe Air SDK always.
-- Make sure you have copied the [iOS frameworks](https://github.com/myflashlab/Admob-ANE/blob/master/GAD_FRAMEWORKS.zip) to "YOU_AIR_SDK\lib\aot\stub"
+- Make sure you have copied the [iOS frameworks](https://github.com/myflashlab/Admob-ANE/#requirements) to "YOU_AIR_SDK\lib\aot\stub"
 
 ## Configuring the Air manifest .xml file ##
 When you are sure that you have successfully implemented the ANEs into your project, it's time to set the Air manifest file so your app can correctly communicate with the Admob servers.
@@ -47,11 +47,11 @@ And finally include the AdActivity configChanges and themes.
 ```
 
 **Manifest setup required for the iOS side:** 
-On the iOS side, you need to make sure the minimum iOS version is 7.0
+On the iOS side, you need to make sure the minimum iOS version is 8.0
 ```xml
-<!-- iOS 7.0 or higher can support this ANE -->
+<!-- iOS 8.0 or higher can support this ANE -->
 <key>MinimumOSVersion</key>
-<string>7.0</string>
+<string>8.0</string>
 ```
 
 Then you need to bypass the iOS > 9 limitations by adding the following.
