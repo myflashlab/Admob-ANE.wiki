@@ -11,7 +11,7 @@ implementing the Admob ANE into your Air project is similar to all the other ANE
 	<extensionID>com.myflashlab.air.extensions.dependency.googlePlayServices.basement</extensionID>
 	
 	<!-- And finally embed the main Admob ANE -->
-    <extensionID>com.myflashlab.air.extensions.admob</extensionID>
+	<extensionID>com.myflashlab.air.extensions.admob</extensionID>
 	
   </extensions>
 ```
@@ -52,11 +52,7 @@ On the iOS side, you need to make sure the minimum iOS version is 8.0
 <!-- iOS 8.0 or higher can support this ANE -->
 <key>MinimumOSVersion</key>
 <string>8.0</string>
-```
 
-Then you need to bypass the iOS > 9 limitations by adding the following.
-```xml
-<!-- Required for iOS 9 support, read more about this here: https://firebase.google.com/docs/admob/ios/ios9 -->
 <key>NSAppTransportSecurity</key>
 <dict>
 	<key>NSAllowsArbitraryLoads</key>

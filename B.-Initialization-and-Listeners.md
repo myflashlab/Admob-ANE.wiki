@@ -1,4 +1,4 @@
-In the [previous step](https://github.com/myflashlab/Admob-ANE/wiki/A.-Preparing-the-Adobe-Air-side) you found out how you should implement Admob into your project and how you should set the [Air manifest .xml file](https://github.com/myflashlab/Admob-ANE/blob/master/FD/application.xml). In this page you will see how you can initialize the Admob ANE and what are the general events, to listen to user interactions with the ads.
+In the [previous step](https://github.com/myflashlab/Admob-ANE/wiki/A.-Preparing-the-Adobe-Air-side) you found out how you should implement Admob into your project and how you should set the [Air manifest .xml file](https://github.com/myflashlab/Admob-ANE/blob/master/AIR/Main-app.xml). In this page you will see how you can initialize the Admob ANE and what are the general events, to listen to user interactions with the ads.
 
 ### Initializing Admob ###
 First, you should import the main Admob classes as follow:
@@ -17,7 +17,7 @@ Third, you should listen to general ad events as follow. We're calling them **ge
 ```actionscript
 AdMob.api.addEventListener(AdMobEvents.AD_CLOSED, 	onAdClosed);
 AdMob.api.addEventListener(AdMobEvents.AD_FAILED, 	onAdFailed);
-AdMob.api.addEventListener(AdMobEvents.AD_LEFT_APP, onAdLeftApp);
+AdMob.api.addEventListener(AdMobEvents.AD_LEFT_APP, 	onAdLeftApp);
 AdMob.api.addEventListener(AdMobEvents.AD_LOADED, 	onAdLoaded);
 AdMob.api.addEventListener(AdMobEvents.AD_OPENED, 	onAdOpened);
 
