@@ -11,3 +11,4 @@
 3. [Understanding Ad requests](https://github.com/myflashlab/Admob-ANE/wiki/C.-Understanding-Ad-Requests)
 4. [Managing banner Ads](https://github.com/myflashlab/Admob-ANE/wiki/D.-Managing-Banner-Ads)
 5. [Managing Interstitial Ads](https://github.com/myflashlab/Admob-ANE/wiki/E.-Managing-Interstitial-Ads)
+6. [GDPR compliance](https://github.com/myflashlab/Admob-ANE/wiki/F.-Requesting-Consent)

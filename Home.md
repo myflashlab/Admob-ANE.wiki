@@ -11,6 +11,7 @@ Thanks for your interest in our [Admob Air Native Extension](http://www.myflashl
 [C. Understanding Ad Requests](https://github.com/myflashlab/Admob-ANE/wiki/C.-Understanding-Ad-Requests)  
 [D. Managing Banner Ads](https://github.com/myflashlab/Admob-ANE/wiki/D.-Managing-Banner-Ads)  
 [E. Managing Interstitial Ads](https://github.com/myflashlab/Admob-ANE/wiki/E.-Managing-Interstitial-Ads)  
+[F. GDPR compliance](https://github.com/myflashlab/Admob-ANE/wiki/F.-Requesting-Consent)  
 
 ### Best Practices ###
 [What is the best way to use Interstitial ads](https://support.google.com/admob/answer/6066980?hl=en)  
