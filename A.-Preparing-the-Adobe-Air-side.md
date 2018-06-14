@@ -20,7 +20,7 @@ implementing the Admob ANE into your Air project is similar to all the other ANE
 
 To test if you have successfully embedded the ANE, import ```com.myflashlab.air.extensions.admob.AdMob;``` and then call ```AdMob.init(stage, "");``` If you received any error message or your app crashed, it means that there is something wrong in your setup. If that's the case, please watch [these videos here on YouTube](https://www.youtube.com/watch?v=Oubsb_3F3ec&list=PL_mmSjScdnxnSDTMYb1iDX4LemhIJrt1O). In these videos, I have explained all different reasons that might have caused the crash. To help you even more, I can list some of the specefic mistakes that developers make when using this ANEs:
 - Do NOT run the ANE on a simulator. Use a real device.
-- Use the latest Adobe Air SDK always.
+- Always use the latest Adobe AIR SDK.
 - Make sure you have copied the [iOS frameworks](https://github.com/myflashlab/Admob-ANE/#requirements) to "YOU_AIR_SDK\lib\aot\stub"
 
 ## Configuring the Air manifest .xml file ##
