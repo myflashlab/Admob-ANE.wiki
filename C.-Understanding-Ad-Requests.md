@@ -4,10 +4,10 @@ We will see how ad requests are sent in [**Managing Banner Ads**](https://github
 
 For more details about what parameters you have access to when sending an ad request, please read the [documentation here](http://myflashlab.github.io/asdoc/com/myflashlab/air/extensions/admob/AdRequest.html). Following is a list of most important properties.
 
-* gender
+* gender (*deprecated*)
 * isDesignedForFamilies *(works on Android only)*
 * keywords
 * location
 * requestAgent
 * tagForChildDirectedTreatment
-* userBirthday
+* userBirthday (*deprecated*)
