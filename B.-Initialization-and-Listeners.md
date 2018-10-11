@@ -9,6 +9,13 @@ import com.myflashlab.air.extensions.admob.*;
 Second, you should initialize the Admob by calling the ```init``` method and pass in the ```flash.display.Stage``` instance and the [Application ID you received in your Admob console in Step 2](https://github.com/myflashlab/Admob-ANE/wiki/02.-Create-a-new-app-for-monetization)
 ```actionscript
 AdMob.init(stage, "ca-app-pub-9002001127208746~3709582175");
+
+/*
+	If you want to initialize DoubleClick SDK instead of admob, all you have
+	to do is to pass null as the second parameter when initializing the ANE:
+
+	AdMob.init(stage, null);
+*/
 ```
 **IMPORTANT:** As an AIR programmer, especially if you are using [FlashDevelop IDE](http://www.flashdevelop.org/) for your developments, you know that the ```Stage``` reference will not have the correct dimensions if you call ```stageWidth``` and ```stageHeight``` too soon in your project. And this happens on the iOS side only! So, when you are building your App, make sure you are initializing the Admob ANE only when you are sure the ```Stage``` dimentions are final. If you don't notice this tip, you will spend many hours wondering why your Ads are not positioned correctly!
 
